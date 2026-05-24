@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family:
+    "Segoe UI",
+    "PingFang SC",
+    "Microsoft YaHei",
+    sans-serif;
+}
+
+textarea,
+pre,
+code {
+  font-family:
+    "Cascadia Code",
+    "Fira Code",
+    Consolas,
+    "Courier New",
+    monospace;
+}
